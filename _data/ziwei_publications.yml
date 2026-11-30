@@ -88,8 +88,8 @@
       image: /images/RAMamba-Net.png
       title: "RAMamba-Net: A Reliability-Aware and Mamba-Based Multimodal Fusion Network for Auditory Attention Detection"
       authors: "Xingyi He<sup>*</sup>, <strong>Ziwei Wang</strong><sup>*</sup>, and Dongrui Wu<sup>#</sup>"
-      venue: ICLR 2027 submission
-      venue_short: ICLR 2027
+      venue: 
+      venue_short: 
       status: Under review
       description: "Reliability-aware EEG–EOG fusion combines band-aware Conformer and Mamba encoders, cross-modal attention, and sample-wise modality weighting."
       paper: https://arxiv.org/abs/2609.11372
@@ -147,8 +147,8 @@
       image: /images/CoMA-DiT.png
       title: Exploring Diffusion Transformers for Cross-Modal Augmentation in Multimodal Brain State Decoding
       authors: "<strong>Ziwei Wang</strong>, Xingyi He, Hongbin Wang, Tianwang Jia, Bohan Fang, and Dongrui Wu<sup>#</sup>"
-      venue: ICLR 2027 submission
-      venue_short: ICLR 2027
+      venue: 
+      venue_short: 
       status: Under review
       description: "CoMA-DiT treats paired modalities as mutual generative supervision through cross-modal attention and reliability-gated latent augmentation."
       paper: https://arxiv.org/abs/2609.11341
