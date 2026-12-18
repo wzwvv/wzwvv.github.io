@@ -193,6 +193,7 @@ author_profile: false
     </div>
 
     <ol class="zw-news-list" tabindex="0" aria-label="News timeline, newest first">
+      <li><time datetime="2026-12">Dec. 2026</time><p><a href="https://arxiv.org/abs/2609.11341" target="_blank" rel="noopener">CoMA-DiT</a>, our paper on cross-modal augmentation for brain state decoding, was accepted by <em>ICLR 2027</em>.</p></li>
       <li><time datetime="2026-10">Oct. 2026</time><p>Named one of ten university-wide recipients of <a href="https://gszz.hust.edu.cn/info/1087/3863.htm" target="_blank" rel="noopener">Academic Rising Star, HUST</a> (华中科技大学学术新星).</p></li>
       <li><time datetime="2026-10">Oct. 2026</time><p><a href="https://arxiv.org/abs/2610.08817" target="_blank" rel="noopener">DenoFlow</a> was accepted by <em>Knowledge-Based Systems</em>.</p></li>
       <li><time datetime="2026-10">Oct. 2026</time><p>Released the <a href="https://arxiv.org/abs/2610.33058" target="_blank" rel="noopener">KDHNet</a> preprint.</p></li>
