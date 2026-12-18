@@ -109,6 +109,15 @@
   title: Data Generation and Foundations for Large Neural Models
   summary: Develop physiologically grounded augmentation, generation, denoising, and evaluation tools for data-efficient neural foundation models.
   publications:
+    - mark: DiT
+      image: /images/CoMA-DiT.png
+      title: Exploring Diffusion Transformers for Cross-Modal Augmentation in Multimodal Brain State Decoding
+      authors: "<strong>Ziwei Wang</strong>, Xingyi He, Hongbin Wang, Tianwang Jia, Bohan Fang, and Dongrui Wu<sup>#</sup>"
+      venue: International Conference on Learning Representations
+      venue_short: ICLR 2027
+      status: Accepted
+      description: "CoMA-DiT treats paired modalities as mutual generative supervision through cross-modal attention and reliability-gated latent augmentation."
+      paper: https://arxiv.org/abs/2609.11341
     - mark: TF
       image: /images/CSDA.png
       title: Time-Frequency Transform Based EEG Data Augmentation for Brain–Computer Interfaces
@@ -143,15 +152,6 @@
       description: "A unified taxonomy and benchmark spanning four BCI paradigms and four evaluation dimensions: signal realism, physiological plausibility, downstream utility, and privacy."
       paper: https://arxiv.org/abs/2603.12296
       code: https://github.com/wzwvv/DG4BCI
-    - mark: DiT
-      image: /images/CoMA-DiT.png
-      title: Exploring Diffusion Transformers for Cross-Modal Augmentation in Multimodal Brain State Decoding
-      authors: "<strong>Ziwei Wang</strong>, Xingyi He, Hongbin Wang, Tianwang Jia, Bohan Fang, and Dongrui Wu<sup>#</sup>"
-      venue: International Conference on Learning Representations
-      venue_short: ICLR 2027
-      status: Accepted
-      description: "CoMA-DiT treats paired modalities as mutual generative supervision through cross-modal attention and reliability-gated latent augmentation."
-      paper: https://arxiv.org/abs/2609.11341
     - mark: DF
       image: /images/DenoFlow.png
       title: "DenoFlow: Flow Matching for SSVEP Denoising under Recorded Physiological Artifacts"
