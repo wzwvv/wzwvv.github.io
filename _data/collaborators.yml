@@ -11,7 +11,8 @@
 - name: Hongbin Wang
   initials: HW
   stage: Ph.D. Candidate
-  venue: IEEE TBME
+  venue: IEEE RBME
+  paper: https://ieeexplore.ieee.org/document/11838648
   url: https://scholar.google.com/citations?user=1F5ERP8AAAAJ&hl=en
 - name: Tianwang Jia
   initials: TJ
@@ -47,3 +48,7 @@
   stage: M.S.
   venue: IEEE TIFS
   url: https://scholar.google.com/citations?user=dtDMET8AAAAJ&hl=en
+- name: Baicheng Chen
+  initials: BC
+  venue: IEEE TAI
+  paper: https://www.computer.org/csdl/journal/ai/5555/01/11821209/2lTwxM6OMda

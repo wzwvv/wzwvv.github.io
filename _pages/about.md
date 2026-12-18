@@ -392,15 +392,19 @@ author_profile: false
 
     <div class="zw-collaborator-grid">
       {% for person in site.data.collaborators %}
-        {% if person.url %}<a class="zw-collaborator-card" href="{{ person.url }}" target="_blank" rel="noopener">{% else %}<div class="zw-collaborator-card zw-collaborator-static">{% endif %}
+        <div class="zw-collaborator-card{% unless person.url or person.paper %} zw-collaborator-static{% endunless %}">
           <span class="zw-collaborator-avatar" aria-hidden="true">{{ person.initials }}</span>
           <span class="zw-collaborator-info">
-            <strong>{{ person.name }}</strong>
-            <small>{{ person.stage }}</small>
-            {% if person.venue %}<em>{{ person.venue }}</em>{% endif %}
+            <strong>{% if person.url %}<a class="zw-collaborator-link" href="{{ person.url | escape }}" target="_blank" rel="noopener">{{ person.name }}</a>{% else %}{{ person.name }}{% endif %}</strong>
+            {% if person.stage %}<small>{{ person.stage }}</small>{% endif %}
+            {% if person.paper %}
+              <em><a class="zw-collaborator-paper{% unless person.url %} zw-collaborator-link{% endunless %}" href="{{ person.paper | escape }}" target="_blank" rel="noopener" aria-label="{{ person.venue }} paper by {{ person.name }}">{{ person.venue }} <span aria-hidden="true">↗</span></a></em>
+            {% elsif person.venue %}
+              <em>{{ person.venue }}</em>
+            {% endif %}
           </span>
           {% if person.url %}<span class="zw-collaborator-arrow" aria-hidden="true">↗</span>{% endif %}
-        {% if person.url %}</a>{% else %}</div>{% endif %}
+        </div>
       {% endfor %}
     </div>
   </section>
